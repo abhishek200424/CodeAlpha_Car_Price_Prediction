@@ -1,0 +1,148 @@
+{
+  "dataset_rows_after_dedup": 299,
+  "train_rows": 239,
+  "test_rows": 60,
+  "reference_year": 2019,
+  "best_model": "Extra Trees",
+  "models": [
+    {
+      "model": "Extra Trees",
+      "cv_mean_r2": 0.8909,
+      "cv_std_r2": 0.0883,
+      "test_r2": 0.8609,
+      "test_mae": 0.8527,
+      "test_rmse": 1.8936
+    },
+    {
+      "model": "Log-Target GBR",
+      "cv_mean_r2": 0.8971,
+      "cv_std_r2": 0.1223,
+      "test_r2": 0.8391,
+      "test_mae": 0.9587,
+      "test_rmse": 2.0364
+    },
+    {
+      "model": "Lasso Regression",
+      "cv_mean_r2": 0.8745,
+      "cv_std_r2": 0.037,
+      "test_r2": 0.7526,
+      "test_mae": 1.4977,
+      "test_rmse": 2.525
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_mean_r2": 0.8666,
+      "cv_std_r2": 0.0385,
+      "test_r2": 0.7159,
+      "test_mae": 1.547,
+      "test_rmse": 2.7061
+    },
+    {
+      "model": "Linear Regression",
+      "cv_mean_r2": 0.8628,
+      "cv_std_r2": 0.0409,
+      "test_r2": 0.7126,
+      "test_mae": 1.5467,
+      "test_rmse": 2.7215
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_mean_r2": 0.8845,
+      "cv_std_r2": 0.1068,
+      "test_r2": 0.6749,
+      "test_mae": 1.2288,
+      "test_rmse": 2.8945
+    },
+    {
+      "model": "Random Forest",
+      "cv_mean_r2": 0.8922,
+      "cv_std_r2": 0.085,
+      "test_r2": 0.4961,
+      "test_mae": 1.4678,
+      "test_rmse": 3.6039
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "num__Present_Price",
+      "importance": 0.3954
+    },
+    {
+      "feature": "cat__Brand_toyota",
+      "importance": 0.2218
+    },
+    {
+      "feature": "cat__Selling_type_Dealer",
+      "importance": 0.1331
+    },
+    {
+      "feature": "num__Vehicle_Age",
+      "importance": 0.0767
+    },
+    {
+      "feature": "cat__Transmission_Automatic",
+      "importance": 0.0598
+    },
+    {
+      "feature": "cat__Transmission_Manual",
+      "importance": 0.0484
+    },
+    {
+      "feature": "num__Driven_kms",
+      "importance": 0.0285
+    },
+    {
+      "feature": "cat__Fuel_Type_Diesel",
+      "importance": 0.0101
+    },
+    {
+      "feature": "num__Kms_Per_Year",
+      "importance": 0.0095
+    },
+    {
+      "feature": "cat__Fuel_Type_Petrol",
+      "importance": 0.008
+    }
+  ],
+  "sample_predictions": [
+    {
+      "input": {
+        "Car_Name": "swift",
+        "Year": 2016,
+        "Present_Price": 6.5,
+        "Driven_kms": 28000,
+        "Fuel_Type": "Petrol",
+        "Selling_type": "Dealer",
+        "Transmission": "Manual",
+        "Owner": 0
+      },
+      "predicted_selling_price_lakhs": 4.97
+    },
+    {
+      "input": {
+        "Car_Name": "fortuner",
+        "Year": 2015,
+        "Present_Price": 35.0,
+        "Driven_kms": 45000,
+        "Fuel_Type": "Diesel",
+        "Selling_type": "Dealer",
+        "Transmission": "Automatic",
+        "Owner": 0
+      },
+      "predicted_selling_price_lakhs": 23.24
+    },
+    {
+      "input": {
+        "Car_Name": "Royal Enfield Classic 350",
+        "Year": 2017,
+        "Present_Price": 1.47,
+        "Driven_kms": 12000,
+        "Fuel_Type": "Petrol",
+        "Selling_type": "Individual",
+        "Transmission": "Manual",
+        "Owner": 0
+      },
+      "predicted_selling_price_lakhs": 1.2
+    }
+  ]
+}
